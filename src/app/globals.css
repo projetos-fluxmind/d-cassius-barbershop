@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-gold: #C9A84C;
+  --color-gold-light: #DFBF6E;
+  --color-gold-dark: #A68A3D;
+  --color-background: #000000;
+  --color-surface: #1A1A1A;
+  --color-surface-hover: #262626;
+  --color-accent: #C9A84C;
+
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+:root {
+  --background: #000000;
+  --foreground: #ffffff;
+  --gold: #C9A84C;
+}
+
+body {
+  background-color: var(--background);
+  color: #ffffff;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-serif);
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #A68A3D 0%, #C9A84C 50%, #DFBF6E 100%);
+}
+
+.gold-text-gradient {
+  background: linear-gradient(135deg, #A68A3D 0%, #C9A84C 50%, #DFBF6E 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
